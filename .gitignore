@@ -1,0 +1,13 @@
+# Vagrant runtime state
+.vagrant/
+
+# Word documents (delivered separately)
+*.docx
+*.doc
+.word
+*.word
+
+# Optional: editor/OS clutter (safe to ignore)
+.DS_Store
+Thumbs.db
+~$*
